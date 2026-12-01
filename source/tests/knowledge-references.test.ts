@@ -42,3 +42,13 @@ test('outline uses explicit direct parents and order, not unordered ancestry', (
   assert.equal(outline.children[0].children[0].text, 'complete child');
   assert.equal(buildOutline(blocks[0], blocks).children[0].uid, 'block0002');
 });
+
+// (seen in Roam) PDF preview printed `{{[[TODO]]}}` as the literal text "{{TODO}}" instead of a checkbox.
+test('task markers are recognised as checkboxes, not page references', async () => {
+  const { taskMarker } = await import('../packages/knowledge/src/references.ts');
+  assert.deepEqual(taskMarker('{{[[TODO]]}} Ship it'), { done: false, length: 12 });
+  assert.deepEqual(taskMarker('{{[[DONE]]}} Shipped'), { done: true, length: 12 });
+  assert.deepEqual(taskMarker('{{TODO}} legacy'), { done: false, length: 8 });
+  assert.equal(taskMarker('see {{[[TODO]]}}'), null);
+  assert.equal(taskMarker('[[TODO]] page link'), null);
+});

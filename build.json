@@ -2,10 +2,10 @@
   "name": "Roam Suite: knowledge",
   "version": "0.1.0",
   "main": "extension.js",
-  "sourceCommit": "ca4cf7d8870a91d786026c009efaa778cc8586d3",
+  "sourceCommit": "85854a62e4095ef5880da8ac2e1f2e82b1b2c5fa",
   "dirty": false,
-  "sha256": "845d2e88bcd05d9a94ea0daa987c819d35d1aede4b81d44c00e0655de46bdd9f",
-  "bytes": 5154176,
+  "sha256": "b73df68c62b43231da6030ca79546ad5c3200322bbd30e0c4b59b4d732fd2868",
+  "bytes": 5154818,
   "inputs": [
     "node_modules/@babel/runtime/helpers/esm/arrayLikeToArray.js",
     "node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js",
