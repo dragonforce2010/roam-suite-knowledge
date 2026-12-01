@@ -1,3 +1,7 @@
+> **Superseded by [Roam Suite: Living Mindmap & PDF](https://github.com/dragonforce2010/roam-suite-living-mindmap)** — an editable mind map inside your page and PDF export with real text. This v0.1 extension is no longer developed.
+>
+> **已由 [Roam Suite: Living Mindmap & PDF](https://github.com/dragonforce2010/roam-suite-living-mindmap) 取代**，本 v0.1 扩展不再维护。
+
 # Roam Suite: Knowledge
 
 **Mind maps, a tag browser, a table editor and real PDF export for [Roam Research](https://roamresearch.com), ported from four popular Logseq plugins.**
